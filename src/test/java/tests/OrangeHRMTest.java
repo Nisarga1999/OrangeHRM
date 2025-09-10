@@ -22,7 +22,7 @@ public class OrangeHRMTest {
         Thread.sleep(2000);
 
         PIMPage pimPage = new PIMPage(driver);
-        String[][] employees = {{"nisha", "aia"}, {"vani", "varu"}, {"shree", "raksha"}};
+        String[][] employees = {{"nisarga", "anitha"}, {"vani", "shree"}, {"varu", "veera"}};
 
         for (String[] emp : employees) {
             pimPage.addEmployee(emp[0], emp[1]);
